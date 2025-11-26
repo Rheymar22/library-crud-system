@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('category');
             $table->integer('quantity');
             $table->decimal('price', 8, 2);
-            $table->integer('publication_year'); // Changed from year() to integer()
+            $table->year('publication_year');
             $table->timestamps();
         });
     }
